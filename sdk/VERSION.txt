@@ -1,0 +1,1 @@
+PluginSDK 0c9b99a032c88d6326f791b0b097eec80f943c4e (SDK 0.4.0, plugin ABI 5; local clone deps\PluginSDK-current)
