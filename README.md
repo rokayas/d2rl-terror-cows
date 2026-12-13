@@ -39,8 +39,8 @@ Set it to `false` and the plugin hooks nothing at all. The file is read when the
 ## Tested with
 
 - Diablo II: Resurrected 3.4.95041 (Steam) with D2RLoader 1.4.0-beta, single player, one game on Hell in the Reign of the Warlock game version, with Convenient Cows installed, using version 0.1.0: the click made the Cow Level a terror zone, the game showed it as terrorized, the cows were at terror zone strength, and the timed terror zone of the moment was kept.
-- Version 0.1.1 differs from 0.1.0 only in three texts and the version number. It passed the offline test and a start of the game to the title screen.
-- Not tested: without Convenient Cows, TCP/IP games (hosting or joining), D2RLoader 1.4.1, expansion games outside the Reign of the Warlock version, Normal and Nightmare, the 30-minute change in play, Heralds.
+- Version 0.1.1 differs from 0.1.0 only in three texts and the version number. It has since been played with D2RLoader 1.4.0-beta and with D2RLoader 1.4.1-beta (single player, Hell, with Convenient Cows installed): the click made the Cow Level a terror zone each time.
+- Not tested: without Convenient Cows, TCP/IP games (hosting or joining), expansion games outside the Reign of the Warlock version, Normal and Nightmare, the 30-minute change in play, Heralds.
 
 At every start the plugin looks up each game routine it uses by its bytes and cross-checks them. If anything differs, for example after a game update, it hooks nothing and says so in its log.
 
